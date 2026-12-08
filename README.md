@@ -1,66 +1,47 @@
 <div align="center">
-
-# Hi there, I'm Grigorii Danilin 👋
-
-**Junior ML / AI Engineer**  
-📍 Paris, France 🇫🇷
-
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/Nefelim584)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_TELEGRAM)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mr.grin584@gmail.com)
-
+  <img src="./assets/signal-flow.svg" width="820" alt="" />
+  <h1>Grigorii Danilin</h1>
+  <p><strong>Junior ML / AI Engineer</strong> · Paris, France</p>
+  <p>Local-first ML · Multimodal systems · On-device inference</p>
+  <p>
+    <a href="https://nefelim584.github.io/Resume/"><strong>Résumé</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://huggingface.co/Nefelim584">Hugging Face</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.kaggle.com/mrgrin548">Kaggle</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:mr.grin584@gmail.com">Email</a>
+  </p>
 </div>
 
----
+## What I build
 
-### 👨‍💻 About Me
+I build tools that run ML on the hardware people already have. In **Photo-to-3D Studio**, a vision-language model extracts structured parameters from reference photos, and a deterministic compiler turns them into editable Blender scenes and GLB assets. I measure how closely the renders match the references with per-view silhouette IoU.
 
-I am a Junior ML / AI Engineer based in Paris, currently combining academic studies in CS & AI with hands-on systems development.
+## Selected open-source projects
 
-- 🎯 **Focus Areas:** Efficient NLP, calibrated decision models, LLM evaluation, and local/low-latency inference.
-- ⚙️ **Engineering Philosophy:** Deep statistical rigor in model training and evaluation using **Python**, paired with high-performance, memory-safe backend services in **Rust**.
-- 🛠️ **Current Endeavors:** Building specialized drop-in alternatives for costly LLM judges and architecting zero-dependency autonomous pipelines.
+### [MeetSummary ↗](https://github.com/Nefelim584/MeetSummary)
+`Swift` · `macOS` · `On-device speech`
 
----
+A macOS meeting recorder that captures microphone and system audio on separate tracks. On-device transcription, speaker diarization, and summarization turn recordings into Markdown notes with decisions and action items.
 
-### 🚀 Featured Projects
+### [Heretic for macOS ↗](https://github.com/Nefelim584/heretic-macos)
+`Python` · `PyTorch MPS` · `Apple Silicon`
 
-#### ⚡ [JEV_Judge — Typed Decision Model & LLM Judge Alternative](https://github.com/Nefelim584/JEV_Judge)
-> A ModernBERT-based decision model (`jev-lite`) outputting typed decisions (Bool / Choice / Score) with calibrated probabilities — designed as a fast, sub-100ms replacement for LLM-as-a-judge.
+An Apple Silicon port of Heretic. The backend uses Metal for local GPU acceleration and exposes a configurable working-set limit for unified memory.
 
-- **Architecture & Training:** Fine-tuned ModernBERT with LoRA & full parameter runs on dual Kaggle T4 GPUs; unified data pipeline via `uv`.
-- **Statistical Rigor:** Comprehensive evaluation suite featuring paired bootstrap confidence intervals, McNemar significance testing, and black-box robustness probes (option-order invariance & IIA).
-- **Model Weights:** Publicly released on [Hugging Face Model Hub](https://huggingface.co/Nefelim584/jev-lite-stage-a).
-- **Stack:** `Python`, `PyTorch`, `Hugging Face Transformers`, `ModernBERT`, `uv`, `pytest`.
+### [OOM-Guard ↗](https://github.com/Nefelim584/OOM-Guard)
+`Python` · `MCP` · `Local coding models`
 
-#### 🦀 [Daily_digest — Autonomous Local NLP Digest Engine](https://github.com/Nefelim584/Daily_digest)
-> Autonomous AI & tech news digest engine built in pure Rust. Runs 100% locally with zero external API dependencies or subscription costs.
+An MCP server that gives coding agents symbol-level views of Python code. It can return signatures, call relationships, or source bodies under a per-session token budget.
 
-- **Algorithmic NLP:** TextRank graph centrality for extractive summarization and TF-IDF vector space clustering.
-- **Backend & Delivery:** Asynchronous Axum REST API with task polling, webhooks, and containerized deployment with multi-stage Docker.
-- **Stack:** `Rust`, `Axum`, `Tokio`, `Docker`, `TF-IDF / TextRank`.
+### [Daily Digest ↗](https://github.com/Nefelim584/Daily_digest)
+`Rust` · `Axum` · `TextRank`
 
----
+A Rust pipeline for AI and tech news. It groups related articles with TF-IDF and produces extractive summaries without a cloud LLM.
 
-### 🧰 Tech Stack
+## Toolkit
 
-| Category | Technologies |
-| :--- | :--- |
-| **Machine Learning & NLP** | PyTorch, Hugging Face (Transformers, Datasets), ModernBERT, Scikit-learn, LoRA / PEFT, Pandas, NumPy |
-| **Programming Languages** | Python, Rust, SQL, TypeScript, Bash |
-| **MLOps, Systems & Tools** | Docker, Git, Linux, `uv`, Pytest, Axum, REST APIs, CI/CD |
-
----
-
-### 📊 Top Languages
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nefelim584&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-</div>
-
----
-
-<div align="center">
-  <sub>Open to collaborations, junior ML/AI roles, and interesting open-source projects. Feel free to reach out!</sub>
-</div>
+**ML & NLP** — Python, PyTorch, Hugging Face Transformers, vision-language models  
+**On-device inference** — PyTorch MPS, llama.cpp, speech recognition and speaker diarization  
+**Systems & tooling** — Rust, Swift, Axum, Docker, pytest
